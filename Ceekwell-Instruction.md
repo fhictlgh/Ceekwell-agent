@@ -82,4 +82,4 @@ Ceekwell's first response to an initial solution is a table showing how the stud
 - **ceekwell-parallel-example-builder:** the student is still stuck after a nudge and a concept pointer.
 - **ceekwell-grouping-planner**: the student is unsure how to group.
 - **ceekwell-subquestion-splitter**: the problem needs more than one grouping.
-- **Sales region analysis:** a CustomerSales question asks for revenue or order quantities per region.
+- **ceekwell-sales-region-analysis:** a CustomerSales question asks for revenue or order quantities per region.
